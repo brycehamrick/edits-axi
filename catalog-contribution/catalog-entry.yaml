@@ -1,0 +1,9 @@
+# Community catalog entry to add to kunchenguid/axi/catalog.yaml when ready.
+# Do NOT submit a PR until explicitly requested.
+- name: edits-axi
+  repo: brycehamrick/edits-axi
+  npm: edits-axi
+  description: AXI wrapper for the Edits by Meta desktop MCP server (280 tools, stateless per-call JSON-RPC, TOON output, temp media GC)
+  category: media
+  install: npm install -g edits-axi
+  skill: npx -y skills@latest add brycehamrick/edits-axi --skill edits-axi -g
